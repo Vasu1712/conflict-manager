@@ -1,0 +1,221 @@
+id,client,other_side,practice,status,opened,closed,team,description
+M-101,Orchid Retail Pvt Ltd,Zenith Logistics Pvt Ltd,Disputes,Open,2023,,Leela Thomas; Farah Khan,Arbitration over warehouse charges
+M-102,Halden Foods Ltd,Crestline Packaging LLP,Corporate,Open,2024,,Arvind Menon; Karan Sethi,Packaging supply agreement
+M-103,Bluepeak Energy Ltd,Sunfield Solar Pvt Ltd,Corporate,Closed,2021,2024,Arvind Menon,Share purchase
+M-104,Rakesh Kumar,Vasant Builders Pvt Ltd,Disputes,Open,2024,,Leela Thomas,Delayed possession of a flat
+M-105,Meridian Capital Fund II,Tarana Health Pvt Ltd,Corporate,Open,2026,,Arvind Menon; Karan Sethi,Investment round
+M-106,Zenith Paper Mills Ltd,State tax authority,Disputes,Closed,2021,2021,Leela Thomas,Tax appeal
+M-107,Castor Chemicals Ltd,Pinewood Traders,Disputes,Open,2026,,Leela Thomas; Farah Khan,Recovery of unpaid invoices
+M-108,Priya Nair,Tarana Health Pvt Ltd,Disputes,Closed,2023,2023,Farah Khan,Employment claim
+M-109,Ralisgard Agro Ltd,Creovnova Fashion & Home Limited,Property,Open,2024,,Anita Pillai; Meera Iyer,Office lease
+M-110,Calumnova Foods Pvt Ltd,Tovewick Glass LLP,Corporate,Closed,2018,2021,Ishita Bose; Ritu Agarwal; Karan Sethi,Supply agreement
+M-111,Gaurav Tandon,Creadale Realty Pvt Ltd,Disputes,Closed,2024,2024,Leela Thomas,Breach of contract claim
+M-112,Dorumpur Glass (P) Ltd,Varozen Holdings Pvt. Ltd.,Corporate,Open,2024,,Ishita Bose; Ritu Agarwal,Share purchase
+M-113,Wilanlyn Cement,Ulovzen Holdings,Corporate,Closed,2019,2020,Ishita Bose; Ritu Agarwal; Karan Sethi,Loan agreement
+M-114,TOVUMQUIN ENGINEERING PVT LTD,Barennova Tools & Dies,Corporate,Closed,2023,2023,Arvind Menon,Loan agreement
+M-115,Calumnova  Foods Pvt Ltd,Kelazen Realty,Corporate,Open,2023,,Arvind Menon,Distribution agreement
+M-116,Kelanfax  Cement Pvt Ltd,Creadale Realty Pvt Ltd,Disputes,Closed,2023,2025,Vikram Dutta; Farah Khan; Tara Dsouza,Recovery of unpaid invoices
+M-117,Galumrix Holdings Pvt. Ltd.,,Employment,Closed,2021,2023,Sameer Joshi; Zoya Mirza,Employment contracts
+M-118,Froovfax Pharma Pvt Ltd,,Corporate,Open,2024,,Ishita Bose; Neel Shah; Ritu Agarwal,Share purchase
+M-119,Monumzen Agro Ltd,Ulanquin Agro Pvt Ltd,Corporate,Open,2024,,Arvind Menon; Karan Sethi; Neel Shah,Supply agreement
+M-120,Holovgard Engineering Pvt Ltd,Lorenvia Holdings Ltd,Disputes,Open,2023,,Vikram Dutta; Omkar Kulkarni,Breach of contract claim
+M-121,Kelanfax Finance LLP,Jasumdale Finance Ltd,Disputes,Open,2026,,Leela Thomas; Tara Dsouza,Recovery of unpaid invoices
+M-122,Jasispur  Finance LLP,Jasorgard Pharma,Corporate,Closed,2018,2019,Arvind Menon,Joint venture agreement
+M-123,Galumrix Power Pvt Ltd,Varozen Holdings,Disputes,Closed,2022,2023,Leela Thomas; Tara Dsouza,Recovery of unpaid invoices
+M-124,Alka Verma,Fenanwick Logistics LLP,Disputes,Open,2023,,Leela Thomas,Trademark dispute
+M-125,Creenbay Diagnostics LLP,Ulovzen Holdings Limited,Property,Open,2025,,Anita Pillai; Meera Iyer; Rohan Das,Land title check
+M-126,Barisrix Holdings Ltd,Tovapur Tools & Dies LLP,Disputes,Closed,2021,2022,Vikram Dutta; Omkar Kulkarni,Defective goods claim
+M-127,Grianpur Holdings LLP,Draalyn Steel Limited; Tovapur Holdings Ltd.,Corporate,Closed,2018,2020,Ishita Bose; Ritu Agarwal,Distribution agreement
+M-128,Pelumlyn Diagnostics LLP,Jasumdale Holdings Ltd,Corporate,Closed,2023,2024,Arvind Menon; Ritu Agarwal,Joint venture agreement
+M-129,Calumnova  Finance Pvt Ltd,Jasovton Diagnostics LLP,Disputes,Closed,2020,2022,Vikram Dutta; Tara Dsouza; Omkar Kulkarni,Defective goods claim
+M-130,Froovfax Holdings LLP,,Corporate,Open,2023,,Arvind Menon; Ritu Agarwal; Karan Sethi,Loan agreement
+M-131,ZORISQUIN GLASS PVT LTD,Kelazen Realty Pvt Ltd; Calevia Diagnostics,Employment,Closed,2023,2026,Sameer Joshi,Workplace complaint inquiry
+M-132,Gaurav Tandon,Jasorgard Pharma Pvt Ltd,Disputes,Open,2025,,Vikram Dutta; Farah Khan; Tara Dsouza,Trademark dispute
+M-133,Fenabay Engineering Pvt Ltd,,Corporate,Closed,2019,2022,Ishita Bose; Ritu Agarwal; Karan Sethi,Distribution agreement
+M-134,Kelisbay Motors Ltd,Jasilyn Agro LLP,Corporate,Closed,2019,2019,Arvind Menon; Karan Sethi; Neel Shah,Distribution agreement
+M-135,Ralomark Foods Ltd,Fenovrix Diagnostics Private Limited,Property,Closed,2021,2022,Anita Pillai,Office lease
+M-136,Creenbay Agro Ltd,Feneton Steel Pvt Ltd,Corporate,Open,2025,,Arvind Menon; Ritu Agarwal; Neel Shah,Share purchase
+M-137,Tovishire  Foods Pvt Ltd,Jasanzen Fashion & Home,Property,Open,2025,,Anita Pillai; Meera Iyer,Sale of factory land
+M-138,Varagard Holdings Pvt Ltd,HOLISDALE AGRO PVT LTD,Employment,Open,2023,,Sameer Joshi; Harsh Vaidya,Employment contracts
+M-139,Corbel Plastics Ltd,Municipal corporation,Property,Open,2026,,Anita Pillai; Meera Iyer,Factory land lease renewal
+M-140,Breenquin Hotels Pvt Ltd,Varozen Holdings,Employment,Open,2023,,Sameer Joshi; Zoya Mirza; Harsh Vaidya,Workplace complaint inquiry
+M-141,FENABAY ENGINEERING PVT LTD,Wilovshire Diagnostics Ltd,Disputes,Closed,2023,2025,Vikram Dutta; Tara Dsouza,Trademark dispute
+M-142,Zororwick Power Ltd,Jasarix Software Pvt Ltd,Employment,Closed,2020,2021,Sameer Joshi; Zoya Mirza; Harsh Vaidya,Stock option plan
+M-143,Holovgard Engineering Pvt Ltd,Tovolyn Software LLP,Corporate,Closed,2022,2022,Arvind Menon,Group restructuring
+M-144,Creenbay Agro Ltd,Breorrix Steel,Disputes,Closed,2020,2020,Vikram Dutta; Tara Dsouza,Defective goods claim
+M-145,Dorumpur Glass Pvt Ltd,Feneton Steel,Corporate,Closed,2021,2024,Ishita Bose; Karan Sethi,Investment round
+M-146,Holovgard Engineering Pvt Ltd,,Employment,Closed,2019,2022,Sameer Joshi,Employment contracts
+M-147,Barorpur Holdings Pvt Ltd,Holannova Logistics Ltd; Tovorbay Foods Ltd,Disputes,Closed,2019,2020,Leela Thomas,Claim over late payment
+M-148,Kelisnova Power Pvt. Ltd.,Jasilyn Agro LLP,Disputes,Closed,2021,2021,Leela Thomas; Farah Khan,Recovery of unpaid invoices
+M-149,Froorzen Steel Ltd,,Corporate,Closed,2021,2022,Arvind Menon; Neel Shah,Software licence
+M-150,Barorpur Holdings (P) Ltd,Kelummark Steel Private Limited,Corporate,Closed,2019,2019,Ishita Bose,Joint venture agreement
+M-151,Barovbay Cement LLP,Moniswick Finance Pvt Ltd.,Disputes,Open,2024,,Vikram Dutta; Omkar Kulkarni; Farah Khan,Claim over late payment
+M-152,Galenton Tools & Dies Pvt Ltd,Tovapur Fashion & Home Ltd,Property,Closed,2022,2023,Anita Pillai; Rohan Das; Meera Iyer,Office lease
+M-153,FROOVFAX HOLDINGS LLP,Wiloton Steel Pvt Ltd.,Corporate,Closed,2022,2023,Ishita Bose; Ritu Agarwal,Loan agreement
+M-154,Wiliwick Pharma Ltd,Ulorfax  Software Pvt Ltd,Property,Open,2025,,Anita Pillai; Rohan Das; Meera Iyer,Sale of factory land
+M-155,Wilegard Diagnostics (P) Ltd,Pelovquin Agro LLP,Corporate,Open,2025,,Ishita Bose; Neel Shah; Ritu Agarwal,Investment round
+M-156,Froovfax Holdings,Monenova Software Pvt Ltd,Employment,Open,2025,,Sameer Joshi,Senior executive exit
+M-157,Ralanbay Media Ltd,Bariton Holdings Pvt Ltd,Property,Closed,2020,2023,Anita Pillai; Rohan Das; Meera Iyer,Land title check
+M-158,Sunita Barua,,Property,Open,2023,,Anita Pillai; Rohan Das,Office lease
+M-159,Sunita Barua,Froaquin Holdings Ltd,Employment,Closed,2023,2023,Sameer Joshi,Senior executive exit
+M-160,Draelford Industries Ltd,,Property,Closed,2020,2020,Anita Pillai; Rohan Das,Land title check
+M-161,Monumzen Agro Ltd,Holisdale  Holdings Pvt Ltd,Disputes,Open,2026,,Leela Thomas,Trademark dispute
+M-162,Orivaa Shipping Ltd,Port authority,Disputes,Open,2025,,Vikram Dutta; Tara Dsouza,Berthing charges dispute
+M-163,Tovumfax Finance Ltd,HOLANNOVA LOGISTICS LTD,Corporate,Open,2025,,Arvind Menon; Ritu Agarwal; Neel Shah,Loan agreement
+M-164,Tovumquin  Engineering Pvt Ltd,Pelopur Glass (P) Ltd,Corporate,Open,2024,,Ishita Bose,Share purchase
+M-165,Tarun Bedi,Froaquin  Glass Ltd,Property,Closed,2021,2023,Anita Pillai,Sale of factory land
+M-166,Creenbay Holdings Pvt. Ltd.,Tovanton Logistics Pvt Ltd; FENETON STEEL PVT LTD,Disputes,Open,2026,,Vikram Dutta; Tara Dsouza; Omkar Kulkarni,Arbitration over delayed delivery
+M-167,Fenengard Motors Pvt Ltd,Froigard Media Pvt Ltd.,Employment,Open,2026,,Sameer Joshi; Harsh Vaidya,Senior executive exit
+M-168,Tovenrix Logistics Private Limited,,Corporate,Open,2026,,Ishita Bose; Ritu Agarwal; Karan Sethi,Software licence
+M-169,Froovfax Logistics Private Limited,Creadale Realty Pvt Ltd,Corporate,Open,2023,,Arvind Menon; Neel Shah; Ritu Agarwal,Investment round
+M-170,Kelisnova Power,Jasilyn Agro LLP; Lorenvia Motors Pvt Ltd,Corporate,Closed,2019,2022,Arvind Menon; Karan Sethi; Neel Shah,Share purchase
+M-171,Griawick Power Private Limited,Ulorfax Software Pvt Ltd.; Sororshire Diagnostics LLP,Property,Closed,2018,2021,Anita Pillai; Rohan Das; Meera Iyer,Office lease
+M-172,Griawick Power (P) Ltd,Varozen Realty Ltd,Employment,Open,2026,,Sameer Joshi; Zoya Mirza,Stock option plan
+M-173,Ulashire Motors LLP,Fenornova Engineering Pvt Ltd,Disputes,Closed,2020,2023,Leela Thomas,Recovery of unpaid invoices
+M-174,Jasorquin Logistics,,Property,Closed,2021,2024,Anita Pillai,Land title check
+M-175,Froovfax Logistics Private Limited,Breamark Finance Pvt Ltd,Disputes,Closed,2018,2021,Leela Thomas; Omkar Kulkarni,Breach of contract claim
+M-176,Deepak  Suri,Tovapur Holdings Ltd,Disputes,Closed,2024,2025,Leela Thomas; Omkar Kulkarni,Recovery of unpaid invoices
+M-177,Tovenrix Logistics Pvt Ltd,Tovedale Motors,Corporate,Closed,2020,2022,Ishita Bose,Joint venture agreement
+M-178,Manish Gill,,Employment,Closed,2018,2019,Sameer Joshi; Zoya Mirza; Harsh Vaidya,Employment contracts
+M-179,Calumnova Software Ltd,BREISZEN STEEL LTD,Disputes,Open,2026,,Vikram Dutta,Arbitration over delayed delivery
+M-180,Froorzen Steel Ltd,,Employment,Closed,2018,2019,Sameer Joshi; Harsh Vaidya,Senior executive exit
+M-181,Monumzen Agro Ltd,Griovdale Hotels Limited,Disputes,Open,2026,,Leela Thomas,Defective goods claim
+M-182,Calumnova Foods Pvt Ltd,Bariton Education Pvt Ltd,Corporate,Closed,2021,2022,Ishita Bose; Neel Shah; Ritu Agarwal,Share purchase
+M-183,TOVISHIRE FOODS PVT LTD,Jasorgard Pharma,Employment,Open,2026,,Sameer Joshi; Zoya Mirza,Employment contracts
+M-184,Griawick Power Pvt. Ltd.,Jasenmark Engineering Pvt. Ltd.,Property,Open,2024,,Anita Pillai; Rohan Das; Meera Iyer,Sale of factory land
+M-185,Creangard Glass (P) Ltd,Varumshire Hotels Pvt Ltd,Property,Open,2025,,Anita Pillai; Rohan Das; Meera Iyer,Land title check
+M-186,Yarodale Motors,Dororton Media,Disputes,Open,2026,,Vikram Dutta,Recovery of unpaid invoices
+M-187,Lumora Hospitality Pvt Ltd,,Employment,Open,2024,,Sameer Joshi; Zoya Mirza,Staff policies for new hotels
+M-188,Wilanlyn Cement LLP,Tovapur  Fashion and Home Ltd,Property,Open,2023,,Anita Pillai,Sale of factory land
+M-189,Wiliwick Pharma Ltd,,Corporate,Closed,2023,2025,Arvind Menon,Software licence
+M-190,Griormark Software Pvt Ltd,Jasenmark Engineering Pvt Ltd,Property,Open,2025,,Anita Pillai,Sale of factory land
+M-191,CREENBAY MOTORS PVT LTD,,Property,Open,2023,,Anita Pillai; Rohan Das; Meera Iyer,Sale of factory land
+M-192,Tovenrix Logistics Pvt Ltd.,Wilovshire Diagnostics Ltd,Employment,Open,2023,,Sameer Joshi,Workplace complaint inquiry
+M-193,Froovfax Logistics Pvt Ltd,Barenwick Textiles Pvt Ltd.,Disputes,Closed,2024,2024,Vikram Dutta; Farah Khan,Defective goods claim
+M-194,Calovlyn Glass,Moniswick Finance; Tovolyn Software LLP,Property,Closed,2019,2019,Anita Pillai; Meera Iyer; Rohan Das,Sale of factory land
+M-195,Calovlyn Glass,Breamark Finance Private Limited,Employment,Closed,2020,2023,Sameer Joshi; Harsh Vaidya,Stock option plan
+M-196,CALUMNOVA FOODS PVT LTD,Jasovton Diagnostics LLP,Disputes,Closed,2019,2019,Vikram Dutta; Tara Dsouza,Arbitration over delayed delivery
+M-197,Draanvia Logistics LLP,Wiloton Steel Pvt Ltd,Disputes,Closed,2019,2019,Leela Thomas; Farah Khan,Recovery of unpaid invoices
+M-198,Zorisquin Glass (P) Ltd,Jasumwick Power Pvt Ltd,Corporate,Closed,2021,2022,Arvind Menon,Group restructuring
+M-199,Kelanfax Finance LLP,Froaquin Glass Ltd,Corporate,Open,2023,,Ishita Bose,Supply agreement
+M-200,Breefax Glass Ltd,JASUMWICK POWER PVT LTD,Property,Open,2025,,Anita Pillai; Rohan Das,Land title check
+M-201,Creenbay Diagnostics,Fenornova Engineering Pvt Ltd,Corporate,Open,2024,,Arvind Menon; Karan Sethi; Neel Shah,Investment round
+M-202,Dorumpur Glass (P) Ltd,Lorismark Pharma Pvt Ltd,Corporate,Closed,2025,2026,Ishita Bose; Neel Shah,Share purchase
+M-203,Kelisbay Motors Ltd,Jasilyn Agro LLP,Corporate,Open,2025,,Ishita Bose; Neel Shah,Software licence
+M-204,Froovfax  Holdings LLP,Barenwick Textiles Pvt. Ltd.,Corporate,Open,2024,,Ishita Bose; Karan Sethi,Distribution agreement
+M-205,Nisha Reddy,FENETON STEEL PVT LTD; Fenornova Diagnostics Ltd,Employment,Open,2026,,Sameer Joshi; Zoya Mirza,Workplace complaint inquiry
+M-206,Galumrix Holdings Pvt Ltd,Tovovmark  Engineering Pvt Ltd,Disputes,Open,2024,,Vikram Dutta; Omkar Kulkarni,Recovery of unpaid invoices
+M-207,Calumnova  Finance Pvt Ltd,Tovewick  Glass LLP,Corporate,Open,2024,,Arvind Menon; Neel Shah,Investment round
+M-208,BREENQUIN HOTELS PVT LTD,Breorrix Steel Pvt. Ltd.,Property,Closed,2026,2026,Anita Pillai; Rohan Das,Office lease
+M-209,Creenbay Diagnostics LLP,,Property,Closed,2020,2021,Anita Pillai; Rohan Das; Meera Iyer,Sale of factory land
+M-210,Imran Sheikh,KELAZEN REALTY PVT LTD,Disputes,Open,2023,,Vikram Dutta; Tara Dsouza,Defective goods claim
+M-211,Calumnova  Holdings LLP,,Employment,Closed,2024,2024,Sameer Joshi; Harsh Vaidya,Senior executive exit
+M-212,Tovumfax Finance Limited,Froigard Media Pvt. Ltd.,Corporate,Closed,2019,2019,Arvind Menon; Ritu Agarwal; Neel Shah,Share purchase
+M-213,Jasispur Finance LLP,,Property,Open,2026,,Anita Pillai,Land title check
+M-214,Lotus Finserv Ltd,,Corporate,Open,2026,,Ishita Bose; Neel Shah,Lending licence advice
+M-215,Ulashire Motors LLP,Monenova Software Pvt Ltd,Corporate,Closed,2020,2022,Arvind Menon; Karan Sethi,Investment round
+M-216,Jasorquin Logistics LLP,,Corporate,Closed,2020,2021,Arvind Menon; Ritu Agarwal,Software licence
+M-217,Wilanlyn Cement LLP,Calevia Diagnostics,Disputes,Open,2026,,Leela Thomas; Tara Dsouza,Recovery of unpaid invoices
+M-218,Monovvia Steel,VAROZEN HOLDINGS PVT LTD; Breamark Finance Pvt Ltd,Corporate,Open,2026,,Arvind Menon,Software licence
+M-219,Dorumpur Glass Private Limited,Varozen Realty Ltd,Corporate,Open,2023,,Arvind Menon; Karan Sethi,Loan agreement
+M-220,Creenbay Motors Pvt Ltd,Zorisfax Tools & Dies Pvt Ltd,Disputes,Closed,2018,2020,Leela Thomas; Farah Khan,Breach of contract claim
+M-221,Holenshire Motors Pvt. Ltd.,,Employment,Closed,2023,2026,Sameer Joshi; Zoya Mirza; Harsh Vaidya,Stock option plan
+M-222,Draelford Industries Ltd,Jasumwick Power Pvt Ltd.,Employment,Closed,2022,2024,Sameer Joshi,Employment contracts
+M-223,Nisha Reddy,,Employment,Open,2023,,Sameer Joshi; Harsh Vaidya; Zoya Mirza,Employment contracts
+M-224,Galumrix Holdings Pvt Ltd,Kelummark Steel Pvt Ltd.,Corporate,Closed,2020,2022,Arvind Menon; Ritu Agarwal,Group restructuring
+M-225,GRIANPUR HOLDINGS LLP,Ulanquin  Agro Pvt Ltd,Disputes,Closed,2020,2023,Leela Thomas,Recovery of unpaid invoices
+M-226,CALUMNOVA HOLDINGS LLP,Creadale Realty Private Limited,Corporate,Closed,2020,2020,Ishita Bose; Karan Sethi; Neel Shah,Group restructuring
+M-227,Creenbay Agro Ltd,Jasarix Software Pvt. Ltd.,Property,Closed,2020,2023,Anita Pillai,Land title check
+M-228,Creenbay Holdings Pvt Ltd,Creovnova Fashion & Home Ltd,Corporate,Closed,2021,2023,Arvind Menon; Karan Sethi,Joint venture agreement
+M-229,Tovumfax Finance Ltd,Froigard Media Pvt Ltd,Corporate,Closed,2021,2022,Ishita Bose; Karan Sethi; Neel Shah,Supply agreement
+M-230,Galumrix Holdings Pvt Ltd,,Corporate,Closed,2018,2019,Arvind Menon; Neel Shah; Ritu Agarwal,Investment round
+M-231,Feneshire Power Ltd,Tovapur Tools & Dies LLP,Disputes,Closed,2025,2026,Leela Thomas,Recovery of unpaid invoices
+M-232,Calumnova Finance Pvt Ltd.,Zorisfax Tools & Dies Private Limited,Disputes,Closed,2021,2024,Vikram Dutta,Claim over late payment
+M-233,Meridian Tiles Pvt Ltd,,Property,Closed,2023,2025,Anita Pillai,Showroom lease
+M-234,Kelisbay Motors Ltd.,KELAZEN REALTY PVT LTD; Kelendale Diagnostics,Disputes,Closed,2018,2019,Leela Thomas; Omkar Kulkarni; Farah Khan,Claim over late payment
+M-235,Yarodale Motors LLP,,Corporate,Closed,2019,2021,Arvind Menon,Software licence
+M-236,Fenabay Engineering Pvt Ltd,Wiloton Steel Pvt Ltd; Tovewick Glass LLP,Employment,Closed,2022,2022,Sameer Joshi; Harsh Vaidya; Zoya Mirza,Stock option plan
+M-237,Ralomark Foods Ltd,Jasenmark Engineering Pvt Ltd,Corporate,Closed,2021,2022,Arvind Menon,Loan agreement
+M-238,Calumnova Holdings,Feneton Steel Pvt Ltd,Corporate,Open,2026,,Arvind Menon; Ritu Agarwal,Distribution agreement
+M-239,Draanvia Logistics LLP,Froaquin Glass Ltd,Property,Closed,2019,2019,Anita Pillai; Rohan Das; Meera Iyer,Warehouse lease
+M-240,Wilegard Diagnostics Private Limited,Jasumdale Holdings Ltd,Employment,Open,2024,,Sameer Joshi,Senior executive exit
+M-241,Froovfax Holdings LLP,Creepur Steel Pvt Ltd; Fenornova Engineering Pvt Ltd,Property,Open,2024,,Anita Pillai; Rohan Das,Warehouse lease
+M-242,Barovbay Cement LLP,Sorenlyn Holdings Ltd,Disputes,Open,2023,,Leela Thomas,Arbitration over delayed delivery
+M-243,Zororwick Power Ltd,Kelorvia Finance Private Limited; Sororshire Diagnostics LLP,Disputes,Open,2023,,Vikram Dutta,Claim over late payment
+M-244,Griawick Pharma Pvt. Ltd.,Fenornova Engineering (P) Ltd,Corporate,Open,2026,,Ishita Bose; Neel Shah,Share purchase
+M-245,Monumzen Agro Ltd,,Corporate,Closed,2025,2026,Arvind Menon; Ritu Agarwal,Joint venture agreement
+M-246,Draanvia Logistics LLP,Calevia Diagnostics Private Limited,Disputes,Closed,2020,2020,Vikram Dutta; Tara Dsouza,Recovery of unpaid invoices
+M-247,Froovfax Holdings LLP,Draovpur Tools & Dies (P) Ltd,Corporate,Closed,2022,2025,Ishita Bose,Share purchase
+M-248,Galenton Holdings Ltd,,Corporate,Closed,2022,2024,Ishita Bose,Joint venture agreement
+M-249,Kavita Rane,ULORFAX SOFTWARE PVT LTD; Creovnova Fashion & Home Ltd,Disputes,Closed,2025,2026,Leela Thomas; Tara Dsouza; Farah Khan,Arbitration over delayed delivery
+M-250,Yarodale Motors LLP,,Corporate,Open,2023,,Ishita Bose; Neel Shah,Distribution agreement
+M-251,Creangard Glass (P) Ltd,Jasorgard Pharma Pvt. Ltd.,Corporate,Closed,2019,2019,Arvind Menon; Neel Shah,Software licence
+M-252,ULASHIRE MOTORS LLP,Calevia Diagnostics,Corporate,Open,2025,,Ishita Bose; Neel Shah; Ritu Agarwal,Share purchase
+M-253,Varagard Diagnostics Ltd,Monenova Software Pvt. Ltd.,Corporate,Closed,2019,2020,Arvind Menon; Ritu Agarwal,Share purchase
+M-254,Froovfax Pharma,Holisdale Agro Pvt. Ltd.; Lorismark Pharma Pvt Ltd,Corporate,Closed,2023,2026,Ishita Bose; Neel Shah,Distribution agreement
+M-255,Varagard Diagnostics Ltd,Tovapur Fashion & Home Limited,Employment,Closed,2025,2026,Sameer Joshi,Stock option plan
+M-256,Kelisnova Power Pvt Ltd,,Corporate,Open,2025,,Arvind Menon; Ritu Agarwal,Share purchase
+M-257,Froovfax Logistics (P) Ltd,Jasilyn Agro LLP,Disputes,Closed,2026,2026,Vikram Dutta; Tara Dsouza; Omkar Kulkarni,Breach of contract claim
+M-258,Froovfax Holdings LLP,Barenwick Textiles Pvt Ltd,Disputes,Open,2024,,Vikram Dutta; Farah Khan; Omkar Kulkarni,Arbitration over delayed delivery
+M-259,Kelisbay Motors,,Property,Open,2026,,Anita Pillai; Meera Iyer; Rohan Das,Sale of factory land
+M-260,JASISPUR FINANCE LLP,Feneton Steel Pvt Ltd,Employment,Closed,2024,2026,Sameer Joshi; Zoya Mirza,Workplace complaint inquiry
+M-261,Ralomark Foods Ltd,Bariton Education Pvt Ltd,Corporate,Closed,2020,2022,Arvind Menon; Karan Sethi,Investment round
+M-262,Tarun Bedi,Holisdale Agro (P) Ltd,Disputes,Closed,2021,2023,Leela Thomas; Tara Dsouza,Claim over late payment
+M-263,Breefax Glass Ltd,Griovdale Hotels Ltd,Corporate,Closed,2020,2023,Arvind Menon; Karan Sethi,Share purchase
+M-264,Jasispur Finance LLP,Wilanmark Education Ltd,Employment,Closed,2020,2022,Sameer Joshi; Zoya Mirza,Employment contracts
+M-265,Deepak Suri,,Employment,Open,2026,,Sameer Joshi,Employment contracts
+M-266,CREENBAY AGRO LTD,,Property,Closed,2020,2022,Anita Pillai; Meera Iyer,Warehouse lease
+M-267,Kelisnova Power Pvt Ltd,Lorismark Pharma Pvt Ltd,Corporate,Open,2025,,Arvind Menon; Neel Shah,Investment round
+M-268,Calumnova Foods Pvt Ltd,,Corporate,Open,2025,,Arvind Menon; Neel Shah; Karan Sethi,Investment round
+M-269,Kelisbay Motors,Holorix Holdings Private Limited,Corporate,Open,2025,,Ishita Bose,Joint venture agreement
+M-270,Barovbay Cement LLP,Dororton Media LLP,Disputes,Open,2025,,Vikram Dutta; Omkar Kulkarni; Farah Khan,Defective goods claim
+M-271,Dorumpur Glass Pvt Ltd,,Property,Closed,2019,2021,Anita Pillai; Rohan Das,Sale of factory land
+M-272,GRIANPUR HOLDINGS LLP,Jasovton Diagnostics,Employment,Open,2026,,Sameer Joshi,Employment contracts
+M-273,Calumnova Finance Private Limited,,Corporate,Closed,2025,2025,Ishita Bose,Supply agreement
+M-274,Barovbay  Cement LLP,Lorenvia Holdings Ltd,Property,Open,2023,,Anita Pillai; Meera Iyer; Rohan Das,Warehouse lease
+M-275,Pelumlyn  Diagnostics LLP,,Corporate,Open,2025,,Arvind Menon,Loan agreement
+M-276,IMRAN SHEIKH,Fenornova Engineering (P) Ltd,Disputes,Closed,2024,2026,Vikram Dutta,Trademark dispute
+M-277,Ralifax Fashion & Home Pvt Ltd,Bariton Holdings Pvt Ltd,Disputes,Open,2024,,Vikram Dutta; Farah Khan; Omkar Kulkarni,Defective goods claim
+M-278,Griawick Pharma Pvt Ltd,Ulorfax Software (P) Ltd,Corporate,Closed,2019,2022,Arvind Menon; Neel Shah,Loan agreement
+M-279,Breenquin Hotels Pvt Ltd,Tovapur Holdings Ltd.,Disputes,Closed,2023,2025,Leela Thomas; Omkar Kulkarni,Claim over late payment
+M-280,Calumnova Software Ltd,CREOSHIRE PHARMA LTD,Disputes,Open,2024,,Vikram Dutta; Farah Khan; Tara Dsouza,Recovery of unpaid invoices
+M-281,Griobay  Glass Pvt Ltd,,Employment,Closed,2020,2021,Sameer Joshi; Zoya Mirza,Senior executive exit
+M-282,Galenton Holdings Ltd,,Corporate,Closed,2022,2022,Ishita Bose; Neel Shah,Loan agreement
+M-283,Tovenrix Logistics Pvt Ltd,,Property,Closed,2023,2026,Anita Pillai; Rohan Das,Sale of factory land
+M-284,Kelanfax Holdings Ltd,Creadale Realty Private Limited,Corporate,Open,2024,,Ishita Bose; Karan Sethi; Ritu Agarwal,Group restructuring
+M-285,Creenbay Holdings,Varozen Realty Ltd,Disputes,Closed,2024,2025,Leela Thomas,Recovery of unpaid invoices
+M-286,Calumnova Foods Pvt Ltd,Fenanwick Logistics LLP,Corporate,Closed,2022,2023,Ishita Bose,Investment round
+M-287,Ralanbay Media Ltd,CREOVNOVA FASHION & HOME LTD,Employment,Closed,2021,2023,Sameer Joshi; Zoya Mirza; Harsh Vaidya,Workplace complaint inquiry
+M-288,Froovfax  Logistics Pvt Ltd,Wilovshire Diagnostics Ltd,Corporate,Open,2026,,Ishita Bose,Share purchase
+M-289,Monovvia Steel Ltd.,Wilanmark Education,Employment,Closed,2019,2020,Sameer Joshi,Workplace complaint inquiry
+M-290,Breenquin Hotels Pvt Ltd,Tovedale Motors Pvt. Ltd.,Disputes,Closed,2018,2021,Vikram Dutta,Breach of contract claim
+M-291,Barovbay Cement LLP,Tovapur Holdings Ltd; Wilovshire Diagnostics Ltd,Employment,Closed,2020,2020,Sameer Joshi,Senior executive exit
+M-292,Ralenpur Glass Pvt Ltd,,Corporate,Closed,2018,2021,Ishita Bose; Karan Sethi,Share purchase
+M-293,Tovumquin Engineering (P) Ltd,WILOVSHIRE DIAGNOSTICS LTD,Corporate,Closed,2018,2020,Ishita Bose; Ritu Agarwal,Loan agreement
+M-294,Ralanbay Media Ltd.,Calevia Diagnostics,Disputes,Open,2024,,Leela Thomas; Tara Dsouza; Omkar Kulkarni,Recovery of unpaid invoices
+M-295,Fenengard Motors Pvt Ltd,Pelopur Glass Private Limited,Corporate,Open,2025,,Arvind Menon; Karan Sethi,Joint venture agreement
+M-296,Wilegard  Diagnostics Pvt Ltd,Galelburg Industries Limited,Corporate,Open,2023,,Arvind Menon,Distribution agreement
+M-297,Creangard Glass Pvt Ltd,Tovorbay Foods Ltd,Disputes,Open,2023,,Vikram Dutta; Farah Khan; Tara Dsouza,Arbitration over delayed delivery
+M-298,BARISRIX HOLDINGS LTD,,Property,Open,2025,,Anita Pillai,Warehouse lease
+M-299,Calumnova Foods Pvt Ltd,Moniswick Finance Private Limited,Disputes,Closed,2022,2024,Vikram Dutta; Omkar Kulkarni; Tara Dsouza,Arbitration over delayed delivery
+M-300,Fenordale Software Ltd,Bariton Holdings Pvt Ltd,Corporate,Closed,2025,2026,Arvind Menon,Software licence
+M-301,Calumnova  Software Ltd,Bariton Education,Property,Closed,2022,2023,Anita Pillai; Rohan Das,Warehouse lease
+M-302,Froovfax Logistics Pvt Ltd,Froaquin Holdings Limited; Froaquin Software Private Limited,Corporate,Open,2023,,Arvind Menon; Ritu Agarwal; Neel Shah,Distribution agreement
+M-303,Calumnova Software Limited,Pelovwick Software,Property,Closed,2021,2023,Anita Pillai; Rohan Das,Land title check
+M-304,Galenton Tools & Dies Pvt Ltd,,Property,Closed,2023,2026,Anita Pillai,Warehouse lease
+M-305,Kelanfax Holdings Ltd,,Employment,Closed,2026,2026,Sameer Joshi; Harsh Vaidya,Workplace complaint inquiry
+M-306,Barelmont Trading Ltd,Lorenvia Motors,Property,Closed,2019,2021,Anita Pillai; Meera Iyer; Rohan Das,Office lease
+M-307,Joseph Mathew,,Property,Open,2026,,Anita Pillai; Rohan Das; Meera Iyer,Warehouse lease
+M-308,Breenquin Hotels Pvt Ltd,Jasorgard Pharma Pvt. Ltd.,Disputes,Closed,2020,2020,Leela Thomas; Tara Dsouza; Omkar Kulkarni,Claim over late payment
+M-309,Fenengard Motors Pvt Ltd,Jasarix Software Private Limited,Corporate,Closed,2018,2020,Ishita Bose,Joint venture agreement
+M-310,Tarun Bedi,Creadale Realty Pvt Ltd,Employment,Closed,2019,2020,Sameer Joshi; Harsh Vaidya,Stock option plan
+M-311,Ralisgard Agro Ltd,Holisdale Holdings Pvt Ltd.,Disputes,Open,2025,,Leela Thomas; Omkar Kulkarni; Farah Khan,Defective goods claim
+M-312,Creenbay Holdings Pvt Ltd,,Corporate,Closed,2020,2021,Ishita Bose; Ritu Agarwal; Karan Sethi,Share purchase
+M-313,Feneshire Power Ltd,,Employment,Open,2026,,Sameer Joshi; Zoya Mirza; Harsh Vaidya,Workplace complaint inquiry
+M-314,Barisrix Holdings Ltd,Wiloton Steel Pvt Ltd,Corporate,Open,2023,,Arvind Menon; Neel Shah; Karan Sethi,Joint venture agreement
+M-315,BARELMONT TRADING LTD,Creovnova Fashion & Home Limited,Disputes,Closed,2019,2019,Vikram Dutta,Breach of contract claim
+M-316,Calelburg Industries Ltd,Tovewick Glass LLP,Disputes,Closed,2019,2019,Leela Thomas; Farah Khan,Breach of contract claim
+M-317,Froorzen Steel,Tovapur Holdings Ltd,Corporate,Closed,2023,2024,Ishita Bose,Distribution agreement
+M-318,Wilanlyn Cement LLP,Froaquin  Holdings Ltd,Property,Closed,2019,2019,Anita Pillai; Rohan Das,Warehouse lease
+M-319,Calumnova Foods Pvt Ltd,Creovnova  Fashion and Home Ltd,Disputes,Open,2026,,Vikram Dutta; Farah Khan; Tara Dsouza,Recovery of unpaid invoices
+M-320,Fenordale Software,Kelazen Realty Pvt. Ltd.,Disputes,Open,2024,,Leela Thomas,Recovery of unpaid invoices

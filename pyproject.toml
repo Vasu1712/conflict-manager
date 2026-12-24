@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lawfirm-conflict-system"
+version = "1.0.0"
+description = "Law firm conflict-of-interest checking, human-in-the-loop matter intake, and RBAC Q&A system."
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110.0",
+    "httpx>=0.23.0",
+    "pydantic>=2.0.0",
+    "uvicorn>=0.27.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
