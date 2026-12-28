@@ -284,7 +284,7 @@ def app(
             threading.Thread(target=_warm_up, args=(model_client,), daemon=True).start()
         yield
 
-    app = FastAPI(title="MatterGuard · Conflict Check & Matter Intake API", version="2.1.0", lifespan=lifespan)
+    app = FastAPI(title="MGuard · Conflict Check & Matter Intake API", version="2.1.0", lifespan=lifespan)
     app.state.services = services
     # Kept for callers of the earlier API.
     app.state.db, app.state.workflow, app.state.qa = db, services.workflow, services.qa

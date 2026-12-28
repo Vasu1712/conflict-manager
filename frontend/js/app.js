@@ -8,7 +8,7 @@ async function init() {
     state.people = people;
     state.samples = samples;
   } catch (e) {
-    showBanner(`Could not reach the MatterGuard server: ${esc(e.message)}`);
+    showBanner(`Could not reach the MGuard server: ${esc(e.message)}`);
     return;
   }
   const fromHash = decodeURIComponent(location.hash.slice(1));

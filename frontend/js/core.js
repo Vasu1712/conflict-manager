@@ -1,5 +1,5 @@
 "use strict";
-// Shared state, constants and helpers for the MatterGuard UI.
+// Shared state, constants and helpers for the MGuard UI.
 
 const state = {
   people: [],
