@@ -8,8 +8,21 @@ from typing import Optional
 
 from .database import FirmDatabase
 from .extractor import EmailExtractor, HeuristicEmailExtractor, find_unlisted_known_entities, parse_email_headers
-from .models import ApprovalDecision, ExtractedIntake, IntakeRecord, IntakeStatus, Matter, Role
+from .models import ApprovalDecision, ConflictResult, ExtractedIntake, IntakeRecord, IntakeStatus, Matter, Role
 from .policy import ConflictPolicyEngine
+
+
+class StaleVerdictError(ValueError):
+    """The conflict result changed between intake and approval; the API returns it as 409."""
+
+
+def _result_signature(result: ConflictResult) -> tuple:
+    """What an approver relies on: the verdict, which matters matched under which rule, and missing facts."""
+    return (
+        result.verdict,
+        frozenset((m.matched_matter_id, m.rule_triggered, m.matched_entity) for m in result.matches),
+        tuple(result.missing_facts),
+    )
 
 
 class IntakeWorkflowService:
@@ -98,6 +111,36 @@ class IntakeWorkflowService:
             }
         )
 
+    def _recheck_before_approval(self, record: IntakeRecord, actor_name: str) -> None:
+        """Re-run the conflict check against today's matters before a matter is opened.
+
+        The stored result was computed when the email arrived. Matters opened (or closed) since then
+        can change it: e.g. another intake for the adverse party was approved in the meantime. If the
+        result differs, store the fresh one, log it, and refuse, so the approver sees it first.
+        """
+        fresh = self.policy_engine.evaluate(record.extracted)
+        if _result_signature(fresh) == _result_signature(record.conflict_result):
+            return
+        previous = record.conflict_result.verdict
+        record.conflict_result = fresh
+        self.db.save_intake(record)  # still PENDING_REVIEW, now with the current result
+        self.db.append_audit(
+            actor="system",
+            action="VERDICT_CHANGED",
+            target_id=record.intake_id,
+            details={
+                "previous_verdict": previous.value,
+                "verdict": fresh.verdict.value,
+                "matched_matters": [m.matched_matter_id for m in fresh.matches],
+                "approval_attempted_by": actor_name,
+            },
+        )
+        raise StaleVerdictError(
+            f"The conflict check for {record.intake_id} has changed since it was queued "
+            f"({previous.value} → {fresh.verdict.value}). {fresh.summary} "
+            "Review the updated result before approving."
+        )
+
     def decide_intake(self, intake_id: str, decision: ApprovalDecision) -> IntakeRecord:
         """Approve or reject a pending intake. Strictly restricted to the Managing Partner."""
         with self._decision_lock:  # one decision at a time, so a double submit cannot open two matters
@@ -124,6 +167,9 @@ class IntakeWorkflowService:
             raise KeyError(f"Intake '{intake_id}' not found.")
         if record.status != IntakeStatus.PENDING_REVIEW:
             raise ValueError(f"Intake '{intake_id}' is already finalized ({record.status.value}).")
+
+        if decision.approve:
+            self._recheck_before_approval(record, actor.name)
 
         now_iso = datetime.now(timezone.utc).isoformat()
         record.decided_by = actor.name

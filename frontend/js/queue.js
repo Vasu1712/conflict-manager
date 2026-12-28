@@ -477,6 +477,15 @@ async function submitDecision(r, approve, requiresNote) {
     await Promise.all([loadQueue(), loadMatters()]);
   } catch (e) {
     state.modalBusy = false;
+    if (e.status === 409) {
+      // The check changed since the intake was queued (or it was already decided). Close the dialog so
+      // it is reopened against the refreshed result, with its own note requirement.
+      closeModal(true);
+      toast(e.message);
+      state.matters = null;
+      await Promise.all([loadQueue(), loadMatters()]);
+      return;
+    }
     $("#dConfirm", card).disabled = false;
     $("#dError", card).innerHTML = `<div class="flag danger">${icon("alert")}<div>${esc(e.message)}</div></div>`;
   }

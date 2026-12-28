@@ -8,8 +8,12 @@ from dataclasses import dataclass
 
 from .models import Company, OwnershipEdge, OwnershipHop
 
+# Longer forms come before "ltd"/"limited": the first suffix that matches is removed.
 LEGAL_SUFFIXES = (
     "pvt ltd",
+    "pvt limited",
+    "p ltd",  # "(P) Ltd", the Indian short form of Pvt Ltd, once punctuation is stripped
+    "p limited",
     "private limited",
     "private ltd",
     "ltd",

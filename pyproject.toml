@@ -1,6 +1,6 @@
 [build-system]
 requires = ["setuptools>=68"]
-build-backend = "setuptools.build_meta"
+build-api = "setuptools.build_meta"
 
 [project]
 name = "lawfirm-conflict-system"
@@ -15,8 +15,8 @@ dependencies = [
 ]
 
 [project.scripts]
-conflict-desk = "backend.cli:main"
+conflict-desk = "api.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["backend*"]
+include = ["api*"]
 

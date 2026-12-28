@@ -20,7 +20,7 @@ from .models import (
 )
 from .policy import ConflictPolicyEngine
 from .rbac_qa import MatterQAEngine
-from .workflow import IntakeWorkflowService
+from .workflow import IntakeWorkflowService, StaleVerdictError
 
 __all__ = [
     "ApprovalDecision",
@@ -37,6 +37,7 @@ __all__ = [
     "IntakeRecord",
     "IntakeStatus",
     "IntakeWorkflowService",
+    "StaleVerdictError",
     "LLMError",
     "LLMUnavailableError",
     "Matter",

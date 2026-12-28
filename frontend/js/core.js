@@ -64,7 +64,7 @@ async function httpError(res) {
 }
 
 // ---------------------------------------------------------------------------- formatting
-const SUFFIX = /\s+(?:pvt\.?\s+ltd\.?|private\s+limited|private\s+ltd\.?|ltd\.?|limited|llp|llc|inc\.?|plc|corp\.?|corporation)$/i;
+const SUFFIX = /\s+(?:pvt\.?\s+(?:ltd\.?|limited)|\(p\)\s+(?:ltd\.?|limited)|private\s+limited|private\s+ltd\.?|ltd\.?|limited|llp|llc|inc\.?|plc|corp\.?|corporation)$/i;
 
 function titleCase(s) {
   return String(s).toLowerCase().replace(/(^|[\s,(&-])([a-z])/g, (m, a, b) => a + b.toUpperCase());

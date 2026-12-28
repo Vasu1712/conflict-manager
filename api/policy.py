@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import threading
+
 from .database import FirmDatabase
 from .graph import CorporateGraph, EntityResolver, compact_key
 from .models import ConflictMatch, ConflictResult, ExtractedIntake, Matter, OwnershipHop, Verdict
@@ -24,6 +26,8 @@ class ConflictPolicyEngine:
 
     def __init__(self, db: FirmDatabase) -> None:
         self.db = db
+        # evaluate() rebuilds the indexes on self; intake and approval threads must not interleave.
+        self._lock = threading.Lock()
         self._refresh_indexes()
 
     def _refresh_indexes(self) -> None:
@@ -56,6 +60,10 @@ class ConflictPolicyEngine:
                 self.closed_by_client.setdefault(c_key, []).append(m)
 
     def evaluate(self, intake: ExtractedIntake) -> ConflictResult:
+        with self._lock:
+            return self._evaluate(intake)
+
+    def _evaluate(self, intake: ExtractedIntake) -> ConflictResult:
         self._refresh_indexes()
 
         matches: list[ConflictMatch] = []
