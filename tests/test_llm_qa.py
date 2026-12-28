@@ -143,7 +143,7 @@ class TestQAAndIntakeAPI(unittest.TestCase):
 
     def test_ui_is_served(self) -> None:
         client = TestClient(app(DATA_DIR, offline=True))
-        self.assertIn("MatterGuard", client.get("/").text)
+        self.assertIn("MGuard", client.get("/").text)
         for asset in ("styles.css", "js/core.js", "js/queue.js", "js/app.js"):
             self.assertEqual(client.get(f"/static/{asset}").status_code, 200, asset)
         samples = client.get("/samples").json()
