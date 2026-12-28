@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MatterGuard</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111827' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M12 2.5 4 5.5v6c0 5.1 3.4 8.9 8 10.5 4.6-1.6 8-5.4 8-10.5v-6z'/%3E%3Cpath d='M12 6.5v11.8c-2.9-1.3-5-4-5-7.6V7.9z' fill='%23111827'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5.1 3.4 8.9 8 10.5 4.6-1.6 8-5.4 8-10.5v-6z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M12 6.4v11.9c-2.9-1.3-5-4-5-7.6V7.8z" fill="currentColor"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8.5a6 6 0 0 1 12 0c0 6.5 2.5 8 2.5 8h-17S6 15 6 8.5M10.3 20a2 2 0 0 0 3.4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M10 3.5 11.6 8a3 3 0 0 0 1.9 1.9l4.5 1.6-4.5 1.6a3 3 0 0 0-1.9 1.9L10 19.5 8.4 15a3 3 0 0 0-1.9-1.9L2 11.5l4.5-1.6A3 3 0 0 0 8.4 8zM18 3v4M16 5h4M19 16v3M17.5 17.5h3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5L3 9.5z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-sync" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 0 1-13.3 4.8M4.5 12a7.5 7.5 0 0 1 13.3-4.8M18 3.5v3.9h-3.9M6 20.5v-3.9h3.9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check"viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 10v4.5M12 17.2v.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3.5 6.5 8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-mark"><use href="#i-shield"/></svg>
+      <span>MatterGuard</span>
+    </div>
+    <nav class="nav" aria-label="Primary">
+      <button class="nav-link active" data-page="queue">Intake Queue <span class="nav-count" id="navCount">0</span></button>
+      <button class="nav-link" data-page="matters">Matters</button>
+      <button class="nav-link" data-page="audit" id="navAudit">Audit Log</button>
+    </nav>
+    <div class="top-actions">
+      <div class="menu-anchor">
+        <button class="user-chip" id="userChip" aria-haspopup="menu" aria-expanded="false">
+          <span class="avatar" id="userAvatar">··<i class="presence"></i></span>
+          <span class="user-label" id="userLabel">Loading…</span>
+        </button>
+        <div class="menu user-menu" id="userMenu" role="menu" hidden></div>
+      </div>
+      <div class="menu-anchor">
+        <button class="icon-btn" id="bellBtn" aria-label="Notifications" aria-haspopup="menu">
+          <svg><use href="#i-bell"/></svg><i class="bell-dot" id="bellDot" hidden></i>
+        </button>
+        <div class="menu bell-menu" id="bellMenu" role="menu" hidden></div>
+      </div>
+      <button class="icon-btn" id="searchBtn" aria-label="Search"><svg><use href="#i-search"/></svg></button>
+      <button class="icon-btn qa-toggle" id="qaToggle" aria-label="Ask Matters"><svg><use href="#i-chat"/></svg></button>
+    </div>
+  </header>
+
+  <div class="banner" id="banner" role="alert" hidden></div>
+
+  <div class="shell">
+    <!-- Intake queue page -->
+    <section class="page page-queue" id="page-queue">
+      <aside class="queue-col">
+        <div class="col-head">
+          <h2>Intake Queue</h2>
+          <div class="col-head-actions">
+            <button class="icon-btn sm" id="syncBtn" title="Sync inbox: check emails not yet in the queue" aria-label="Sync inbox"><svg><use href="#i-sync"/></svg></button>
+            <button class="icon-btn sm" id="newIntakeBtn" title="New intake" aria-label="New intake"><svg><use href="#i-plus"/></svg></button>
+            <span class="count-badge" id="queueCount">0</span>
+          </div>
+        </div>
+        <div class="search-box">
+          <svg><use href="#i-search"/></svg>
+          <input id="queueSearch" type="search" placeholder="Search queue..." aria-label="Search queue">
+        </div>
+        <div class="run-progress" id="runProgress" hidden></div>
+        <div class="queue-items" id="queueItems"></div>
+      </aside>
+      <main class="detail-col">
+        <div class="detail-scroll" id="detail"></div>
+        <footer class="signoff" id="signoff" hidden></footer>
+      </main>
+    </section>
+
+    <!-- Matters page -->
+    <section class="page page-wide" id="page-matters" hidden>
+      <div class="wide-scroll">
+        <div class="page-head">
+          <div>
+            <h1>Matters</h1>
+            <p class="muted" id="mattersScope"></p>
+          </div>
+          <div class="filters">
+            <div class="search-box inline"><svg><use href="#i-search"/></svg><input id="matterSearch" type="search" placeholder="Search client, other side, team..." aria-label="Search matters"></div>
+            <select id="matterStatus" aria-label="Status"><option value="">Any status</option><option>Open</option><option>Closed</option></select>
+            <select id="matterPractice" aria-label="Practice"><option value="">Any practice</option><option>Corporate</option><option>Disputes</option><option>Employment</option><option>Property</option></select>
+          </div>
+        </div>
+        <div class="card table-card"><table class="table" id="mattersTable"></table></div>
+      </div>
+    </section>
+
+    <!-- Audit page -->
+    <section class="page page-wide" id="page-audit" hidden>
+      <div class="wide-scroll">
+        <div class="page-head">
+          <div>
+            <h1>Audit Log</h1>
+            <p class="muted">Append-only record of evaluations, decisions, refused attempts and questions asked.</p>
+          </div>
+          <div class="filters">
+            <div class="search-box inline"><svg><use href="#i-search"/></svg><input id="auditSearch" type="search" placeholder="Filter by actor, action, target..." aria-label="Filter audit log"></div>
+            <button class="btn" id="auditRefresh" type="button">Refresh</button>
+          </div>
+        </div>
+        <div class="card table-card"><table class="table" id="auditTable"></table></div>
+      </div>
+    </section>
+
+    <!-- Ask Matters -->
+    <aside class="qa-col" id="qaCol">
+      <div class="col-head">
+        <h2>Ask Matters · Q&amp;A</h2>
+        <span class="rbac-pill" id="rbacPill">RBAC</span>
+      </div>
+      <div class="qa-log" id="qaLog" aria-live="polite"></div>
+      <div class="qa-bottom">
+        <form class="qa-input" id="qaForm">
+          <input id="qaInput" placeholder="Ask about firm matters..." autocomplete="off" aria-label="Ask about firm matters">
+          <button type="submit" id="qaSend" aria-label="Send"><svg><use href="#i-send"/></svg></button>
+        </form>
+        <div class="qa-foot"><span id="qaModel"></span><button class="link" id="qaReset" type="button">New chat</button></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card" id="modalCard" role="dialog" aria-modal="true"></div>
+  </div>
+  <aside class="drawer" id="drawer" hidden aria-label="Matter details">
+    <div class="drawer-card">
+      <button class="icon-btn drawer-close" id="drawerClose" aria-label="Close"><svg><use href="#i-x"/></svg></button>
+      <div id="drawerBody"></div>
+    </div>
+  </aside>
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="/static/js/core.js"></script>
+  <script src="/static/js/queue.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

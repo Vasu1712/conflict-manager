@@ -1,0 +1,8 @@
+# Runtime dependencies (kept in step with pyproject.toml).
+# Install: pip install -r requirements.txt
+# Ollama itself is a separate install: https://ollama.com  (then: ollama pull qwen2.5:7b)
+
+fastapi>=0.110.0      # web API and the UI server
+uvicorn>=0.27.0       # ASGI server: uvicorn api.api:app --factory --reload
+pydantic>=2.0.0       # request/response and extraction models
+httpx>=0.23.0         # Ollama client; also used by FastAPI's TestClient in the tests

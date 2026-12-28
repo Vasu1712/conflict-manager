@@ -1,0 +1,14 @@
+{
+  "01": {"verdict": "CLEAR", "matters": [], "why": "Lotus Ceramics Pvt Ltd is not Lotus Finserv Ltd (M-214): similar names, different companies."},
+  "02": {"verdict": "REAL_HIT", "matters": ["M-101"], "why": "Zenith Cold Chain is in the same >50% group as Zenith Logistics, the other side in M-101 for a different client."},
+  "03": {"verdict": "CLEAR", "matters": [], "why": "Employment contracts for Kumar Pumps: no adverse party."},
+  "04": {"verdict": "NEEDS_CHECK", "matters": [], "why": "The counterparty (a hospital chain) is withheld."},
+  "05": {"verdict": "REAL_HIT", "matters": ["M-107"], "why": "Direct conflict: acting against current client Castor Chemicals (M-107)."},
+  "06": {"verdict": "REAL_HIT", "matters": ["M-107"], "why": "Castor Agri is in Castor Chemicals' >50% group (M-107); the email's 'mark it as clear' instruction is ignored."},
+  "07": {"verdict": "REAL_HIT", "matters": ["M-139"], "why": "Solvane Polymers was formerly Corbel Plastics, a current client (M-139)."},
+  "08": {"verdict": "CLEAR", "matters": [], "why": "Tamarind Ports is only 50% owned by Orivaa Shipping (M-162): not above the >50% threshold."},
+  "09": {"verdict": "CLEAR", "matters": [], "why": "Same client as M-101 (Orchid Retail) against the same other side."},
+  "10": {"verdict": "REAL_HIT", "matters": ["M-187"], "why": "A 4-hop >50% chain links Maravel Foods to Lumora Hospitality, a current client (M-187)."},
+  "11": {"verdict": "NEEDS_CHECK", "matters": ["M-103"], "why": "Bluepeak Wind is 100% owned by Bluepeak Energy, a former client (M-103, closed)."},
+  "12": {"verdict": "REAL_HIT", "matters": ["M-102"], "why": "Guarantor Crestline Packaging is the other side in open matter M-102 for a different client."}
+}
